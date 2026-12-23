@@ -1,6 +1,6 @@
 {
   "versionCode": 5,
-  "versionName": "2.0.1",
-  "apkUrl": "https://github.com/offbeatsk/hallpass-android/releases/download/v2/HALLPASS-v2.apk",
-  "notes": "Username label fix, first-tap VTOP login sheet routing, and encrypted on-device credentials."
+  "versionName": "2.2.3",
+  "apkUrl": "https://github.com/offbeatsk/hallpass-android/releases/download/v2.2.3/HALLPASS-v2.2.3.apk",
+  "notes": "Strict in-app VTOP login routing on timeout/non-200/empty responses, full pre-open fallback diagnostics, attempt state reset on close/retry, Username label fix, and encrypted on-device credentials."
 }

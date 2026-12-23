@@ -1,0 +1,6 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/offbeatsk/hallpass-android/releases/download/v1.0.0/HALLPASS-v1.0.0.apk",
+  "notes": "Initial Android release of HALLPASS \u2014 OD Scout, SafeLeave, automatic VTOP Academic Calendar sync, and native haptics."
+}

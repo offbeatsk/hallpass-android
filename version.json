@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "2.0.0",
+  "versionCode": 5,
+  "versionName": "2.0.1",
   "apkUrl": "https://github.com/offbeatsk/hallpass-android/releases/download/v2/HALLPASS-v2.apk",
   "notes": "Username label fix, first-tap VTOP login sheet routing, and encrypted on-device credentials."
 }
